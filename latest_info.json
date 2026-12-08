@@ -1,10 +1,10 @@
 {
-  "generated_utc": "2026-12-08T12:18:15.218675+00:00",
-  "latest_radar_utc": "2026-12-08T12:05:00+00:00",
-  "source_url": "https://www.shmu.sk/data/data002/radar-cappi_z_2_600x480-20261208-1205-mosaic--.png",
+  "generated_utc": "2026-12-08T12:23:16.104334+00:00",
+  "latest_radar_utc": "2026-12-08T12:15:00+00:00",
+  "source_url": "https://www.shmu.sk/data/data002/radar-cappi_z_2_600x480-20261208-1215-mosaic--.png",
   "mode": "fixed_basemap_overlay_v1",
   "base_map": "base_map.png",
-  "precipitation_pixels": 17576,
+  "precipitation_pixels": 16601,
   "strong_core_pixels": 0,
   "strong_core_enabled": true,
   "strong_core_rgb_threshold": {
@@ -40,10 +40,10 @@
     "max_pixels": 144,
     "max_width": 16,
     "max_height": 16,
-    "detected": 48,
-    "filled": 36,
-    "filled_pixels": 132,
-    "largest_filled_pixels": 22
+    "detected": 47,
+    "filled": 39,
+    "filled_pixels": 164,
+    "largest_filled_pixels": 50
   },
   "core_motion_history_frames": 5,
   "core_motion_min_positions": 3,
@@ -53,14 +53,14 @@
     "#FF0000"
   ],
   "palette_stats": {
-    "white_pixels": 225517,
-    "black_pixels": 48028,
-    "red_pixels": 14455,
+    "white_pixels": 226004,
+    "black_pixels": 48410,
+    "red_pixels": 13586,
     "other_pixels": 0
   },
   "movement_components": [
     {
-      "area_pixels": 907,
+      "area_pixels": 447,
       "direction": "JV",
       "motion_source": "precipitation",
       "movement_vector_px_per_5min": {
@@ -68,27 +68,27 @@
         "vy": 8.0
       },
       "center_px": {
-        "x": 238.1,
-        "y": 163.1
+        "x": 250.6,
+        "y": 181.6
       },
       "consistent_measurements": 5
     },
     {
-      "area_pixels": 391,
+      "area_pixels": 416,
       "direction": "JV",
       "motion_source": "precipitation",
       "movement_vector_px_per_5min": {
-        "vx": 6.0,
+        "vx": 4.0,
         "vy": 8.0
       },
       "center_px": {
-        "x": 174.5,
-        "y": 172.0
+        "x": 184.1,
+        "y": 186.0
       },
-      "consistent_measurements": 5
+      "consistent_measurements": 4
     },
     {
-      "area_pixels": 382,
+      "area_pixels": 366,
       "direction": "JV",
       "motion_source": "precipitation",
       "movement_vector_px_per_5min": {
@@ -96,8 +96,8 @@
         "vy": 8.0
       },
       "center_px": {
-        "x": 215.6,
-        "y": 182.3
+        "x": 226.8,
+        "y": 196.6
       },
       "consistent_measurements": 5
     }
