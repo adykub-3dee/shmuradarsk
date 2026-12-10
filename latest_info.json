@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-10T01:03:20.603687+00:00",
+  "generated_utc": "2026-12-10T01:08:23.067205+00:00",
   "latest_radar_utc": "2026-12-10T00:55:00+00:00",
   "source_url": "https://www.shmu.sk/data/data002/radar-cappi_z_2_600x480-20261210-0055-mosaic--.png",
   "mode": "fixed_basemap_overlay_v1",
@@ -71,11 +71,7 @@
         "x": 520.4,
         "y": 166.8
       },
-      "consistent_measurements": 3,
-      "temporal_previous_direction": "V",
-      "temporal_turn_deg": 0.0,
-      "temporal_match_distance_px": 12.5,
-      "temporal_guard_action": "accepted"
+      "consistent_measurements": 3
     },
     {
       "area_pixels": 469,
@@ -89,11 +85,7 @@
         "x": 410.4,
         "y": 165.1
       },
-      "consistent_measurements": 4,
-      "temporal_previous_direction": "JV",
-      "temporal_turn_deg": 26.6,
-      "temporal_match_distance_px": 4.5,
-      "temporal_guard_action": "accepted"
+      "consistent_measurements": 4
     }
   ]
 }
