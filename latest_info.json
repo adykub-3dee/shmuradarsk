@@ -1,10 +1,10 @@
 {
-  "generated_utc": "2026-12-11T03:53:33.542650+00:00",
-  "latest_radar_utc": "2026-12-11T03:45:00+00:00",
-  "source_url": "https://www.shmu.sk/data/data002/radar-cappi_z_2_600x480-20261211-0345-mosaic--.png",
+  "generated_utc": "2026-12-11T03:58:21.834408+00:00",
+  "latest_radar_utc": "2026-12-11T03:50:00+00:00",
+  "source_url": "https://www.shmu.sk/data/data002/radar-cappi_z_2_600x480-20261211-0350-mosaic--.png",
   "mode": "fixed_basemap_overlay_v1",
   "base_map": "base_map.png",
-  "precipitation_pixels": 38662,
+  "precipitation_pixels": 35984,
   "strong_core_pixels": 0,
   "strong_core_enabled": true,
   "strong_core_rgb_threshold": {
@@ -18,10 +18,10 @@
   "motion_scope": "per_connected_component",
   "motion_min_component_pixels": 250,
   "motion_min_precip_pixels": 250,
-  "motion_candidate_components": 9,
-  "motion_arrows": 3,
+  "motion_candidate_components": 13,
+  "motion_arrows": 4,
   "motion_core_guided_arrows": 0,
-  "motion_precipitation_only_arrows": 3,
+  "motion_precipitation_only_arrows": 4,
   "motion_temporal_guard_suppressed": 0,
   "motion_core_conflict_max_angle_deg": 55.0,
   "motion_temporal_turn_max_angle_deg": 60.0,
@@ -40,10 +40,10 @@
     "max_pixels": 144,
     "max_width": 16,
     "max_height": 16,
-    "detected": 122,
-    "filled": 96,
-    "filled_pixels": 258,
-    "largest_filled_pixels": 41
+    "detected": 111,
+    "filled": 91,
+    "filled_pixels": 216,
+    "largest_filled_pixels": 17
   },
   "core_motion_history_frames": 5,
   "core_motion_min_positions": 3,
@@ -53,14 +53,14 @@
     "#FF0000"
   ],
   "palette_stats": {
-    "white_pixels": 211891,
-    "black_pixels": 45673,
-    "red_pixels": 30436,
+    "white_pixels": 214273,
+    "black_pixels": 46091,
+    "red_pixels": 27636,
     "other_pixels": 0
   },
   "movement_components": [
     {
-      "area_pixels": 3035,
+      "area_pixels": 2303,
       "direction": "V",
       "motion_source": "precipitation",
       "movement_vector_px_per_5min": {
@@ -68,35 +68,35 @@
         "vy": 2.0
       },
       "center_px": {
-        "x": 109.7,
-        "y": 232.2
-      },
-      "consistent_measurements": 4,
-      "temporal_previous_direction": "V",
-      "temporal_turn_deg": 0.0,
-      "temporal_match_distance_px": 10.0,
-      "temporal_guard_action": "accepted"
-    },
-    {
-      "area_pixels": 1776,
-      "direction": "V",
-      "motion_source": "precipitation",
-      "movement_vector_px_per_5min": {
-        "vx": 6.0,
-        "vy": 2.0
-      },
-      "center_px": {
-        "x": 176.0,
-        "y": 135.4
+        "x": 176.4,
+        "y": 140.3
       },
       "consistent_measurements": 5,
       "temporal_previous_direction": "V",
-      "temporal_turn_deg": 7.1,
-      "temporal_match_distance_px": 4.3,
+      "temporal_turn_deg": 0.0,
+      "temporal_match_distance_px": 4.9,
       "temporal_guard_action": "accepted"
     },
     {
-      "area_pixels": 410,
+      "area_pixels": 1975,
+      "direction": "V",
+      "motion_source": "precipitation",
+      "movement_vector_px_per_5min": {
+        "vx": 6.0,
+        "vy": 2.0
+      },
+      "center_px": {
+        "x": 124.8,
+        "y": 248.5
+      },
+      "consistent_measurements": 3,
+      "temporal_previous_direction": "V",
+      "temporal_turn_deg": 0.0,
+      "temporal_match_distance_px": 22.2,
+      "temporal_guard_action": "accepted"
+    },
+    {
+      "area_pixels": 593,
       "direction": "V",
       "motion_source": "precipitation",
       "movement_vector_px_per_5min": {
@@ -104,14 +104,28 @@
         "vy": 2.0
       },
       "center_px": {
-        "x": 185.3,
-        "y": 185.8
+        "x": 200.4,
+        "y": 188.4
       },
       "consistent_measurements": 3,
       "temporal_previous_direction": "V",
       "temporal_turn_deg": 0.0,
-      "temporal_match_distance_px": 10.5,
+      "temporal_match_distance_px": 15.3,
       "temporal_guard_action": "accepted"
+    },
+    {
+      "area_pixels": 301,
+      "direction": "V",
+      "motion_source": "precipitation",
+      "movement_vector_px_per_5min": {
+        "vx": 6.0,
+        "vy": 2.0
+      },
+      "center_px": {
+        "x": 91.7,
+        "y": 232.2
+      },
+      "consistent_measurements": 3
     }
   ]
 }
