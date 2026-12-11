@@ -1,10 +1,10 @@
 {
-  "generated_utc": "2026-12-11T02:53:19.135951+00:00",
-  "latest_radar_utc": "2026-12-11T02:45:00+00:00",
-  "source_url": "https://www.shmu.sk/data/data002/radar-cappi_z_2_600x480-20261211-0245-mosaic--.png",
+  "generated_utc": "2026-12-11T02:58:42.868844+00:00",
+  "latest_radar_utc": "2026-12-11T02:50:00+00:00",
+  "source_url": "https://www.shmu.sk/data/data002/radar-cappi_z_2_600x480-20261211-0250-mosaic--.png",
   "mode": "fixed_basemap_overlay_v1",
   "base_map": "base_map.png",
-  "precipitation_pixels": 45349,
+  "precipitation_pixels": 44926,
   "strong_core_pixels": 0,
   "strong_core_enabled": true,
   "strong_core_rgb_threshold": {
@@ -40,10 +40,10 @@
     "max_pixels": 144,
     "max_width": 16,
     "max_height": 16,
-    "detected": 136,
-    "filled": 114,
-    "filled_pixels": 423,
-    "largest_filled_pixels": 41
+    "detected": 135,
+    "filled": 108,
+    "filled_pixels": 364,
+    "largest_filled_pixels": 28
   },
   "core_motion_history_frames": 5,
   "core_motion_min_positions": 3,
@@ -53,28 +53,28 @@
     "#FF0000"
   ],
   "palette_stats": {
-    "white_pixels": 203294,
-    "black_pixels": 45120,
-    "red_pixels": 39586,
+    "white_pixels": 203846,
+    "black_pixels": 45118,
+    "red_pixels": 39036,
     "other_pixels": 0
   },
   "movement_components": [
     {
-      "area_pixels": 714,
-      "direction": "JV",
+      "area_pixels": 760,
+      "direction": "V",
       "motion_source": "precipitation",
       "movement_vector_px_per_5min": {
         "vx": 4.0,
-        "vy": 2.0
+        "vy": 1.0
       },
       "center_px": {
-        "x": 170.7,
-        "y": 203.7
+        "x": 175.1,
+        "y": 205.7
       },
-      "consistent_measurements": 3,
-      "temporal_previous_direction": "V",
-      "temporal_turn_deg": 14.0,
-      "temporal_match_distance_px": 4.7,
+      "consistent_measurements": 4,
+      "temporal_previous_direction": "JV",
+      "temporal_turn_deg": 12.5,
+      "temporal_match_distance_px": 4.9,
       "temporal_guard_action": "accepted"
     }
   ]
