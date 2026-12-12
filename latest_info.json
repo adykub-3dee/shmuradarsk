@@ -1,10 +1,10 @@
 {
-  "generated_utc": "2026-12-12T01:28:17.073057+00:00",
-  "latest_radar_utc": "2026-12-12T01:15:00+00:00",
-  "source_url": "https://www.shmu.sk/data/data002/radar-cappi_z_2_600x480-20261212-0115-mosaic--.png",
+  "generated_utc": "2026-12-12T01:33:20.489898+00:00",
+  "latest_radar_utc": "2026-12-12T01:25:00+00:00",
+  "source_url": "https://www.shmu.sk/data/data002/radar-cappi_z_2_600x480-20261212-0125-mosaic--.png",
   "mode": "fixed_basemap_overlay_v1",
   "base_map": "base_map.png",
-  "precipitation_pixels": 7313,
+  "precipitation_pixels": 7174,
   "strong_core_pixels": 0,
   "strong_core_enabled": true,
   "strong_core_rgb_threshold": {
@@ -40,10 +40,10 @@
     "max_pixels": 144,
     "max_width": 16,
     "max_height": 16,
-    "detected": 45,
-    "filled": 40,
-    "filled_pixels": 170,
-    "largest_filled_pixels": 48
+    "detected": 51,
+    "filled": 47,
+    "filled_pixels": 129,
+    "largest_filled_pixels": 14
   },
   "core_motion_history_frames": 5,
   "core_motion_min_positions": 3,
@@ -53,28 +53,28 @@
     "#FF0000"
   ],
   "palette_stats": {
-    "white_pixels": 233467,
-    "black_pixels": 49543,
-    "red_pixels": 4990,
+    "white_pixels": 233375,
+    "black_pixels": 49588,
+    "red_pixels": 5037,
     "other_pixels": 0
   },
   "movement_components": [
     {
-      "area_pixels": 5566,
-      "direction": "JV",
+      "area_pixels": 5593,
+      "direction": "V",
       "motion_source": "precipitation",
       "movement_vector_px_per_5min": {
         "vx": 2.0,
-        "vy": 2.0
+        "vy": 0.0
       },
       "center_px": {
-        "x": 532.9,
-        "y": 137.9
+        "x": 532.8,
+        "y": 137.5
       },
       "consistent_measurements": 3
     },
     {
-      "area_pixels": 496,
+      "area_pixels": 435,
       "direction": "JV",
       "motion_source": "precipitation",
       "movement_vector_px_per_5min": {
@@ -82,8 +82,8 @@
         "vy": 4.0
       },
       "center_px": {
-        "x": 197.4,
-        "y": 155.9
+        "x": 207.4,
+        "y": 174.5
       },
       "consistent_measurements": 4
     }
