@@ -1,10 +1,10 @@
 {
-  "generated_utc": "2026-12-12T02:38:16.269190+00:00",
-  "latest_radar_utc": "2026-12-12T02:30:00+00:00",
-  "source_url": "https://www.shmu.sk/data/data002/radar-cappi_z_2_600x480-20261212-0230-mosaic--.png",
+  "generated_utc": "2026-12-12T02:43:10.191760+00:00",
+  "latest_radar_utc": "2026-12-12T02:35:00+00:00",
+  "source_url": "https://www.shmu.sk/data/data002/radar-cappi_z_2_600x480-20261212-0235-mosaic--.png",
   "mode": "fixed_basemap_overlay_v1",
   "base_map": "base_map.png",
-  "precipitation_pixels": 9994,
+  "precipitation_pixels": 10532,
   "strong_core_pixels": 0,
   "strong_core_enabled": true,
   "strong_core_rgb_threshold": {
@@ -40,9 +40,9 @@
     "max_pixels": 144,
     "max_width": 16,
     "max_height": 16,
-    "detected": 37,
-    "filled": 33,
-    "filled_pixels": 73,
+    "detected": 41,
+    "filled": 34,
+    "filled_pixels": 69,
     "largest_filled_pixels": 9
   },
   "core_motion_history_frames": 5,
@@ -53,14 +53,14 @@
     "#FF0000"
   ],
   "palette_stats": {
-    "white_pixels": 232185,
-    "black_pixels": 49025,
-    "red_pixels": 6790,
+    "white_pixels": 232106,
+    "black_pixels": 48914,
+    "red_pixels": 6980,
     "other_pixels": 0
   },
   "movement_components": [
     {
-      "area_pixels": 1124,
+      "area_pixels": 1156,
       "direction": "JV",
       "motion_source": "precipitation",
       "movement_vector_px_per_5min": {
@@ -68,17 +68,17 @@
         "vy": 4.0
       },
       "center_px": {
-        "x": 76.0,
-        "y": 202.2
+        "x": 79.3,
+        "y": 205.8
       },
       "consistent_measurements": 4,
       "temporal_previous_direction": "JV",
-      "temporal_turn_deg": 8.1,
-      "temporal_match_distance_px": 6.6,
+      "temporal_turn_deg": 0.0,
+      "temporal_match_distance_px": 4.9,
       "temporal_guard_action": "accepted"
     },
     {
-      "area_pixels": 828,
+      "area_pixels": 898,
       "direction": "JV",
       "motion_source": "precipitation",
       "movement_vector_px_per_5min": {
@@ -86,13 +86,13 @@
         "vy": 4.0
       },
       "center_px": {
-        "x": 177.4,
-        "y": 165.8
+        "x": 179.4,
+        "y": 169.9
       },
       "consistent_measurements": 5,
       "temporal_previous_direction": "JV",
       "temporal_turn_deg": 0.0,
-      "temporal_match_distance_px": 5.1,
+      "temporal_match_distance_px": 4.5,
       "temporal_guard_action": "accepted"
     }
   ]
