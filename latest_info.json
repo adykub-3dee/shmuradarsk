@@ -1,10 +1,10 @@
 {
-  "generated_utc": "2026-12-12T23:13:20.008703+00:00",
-  "latest_radar_utc": "2026-12-12T23:05:00+00:00",
-  "source_url": "https://www.shmu.sk/data/data002/radar-cappi_z_2_600x480-20261212-2305-mosaic--.png",
+  "generated_utc": "2026-12-12T23:18:18.571416+00:00",
+  "latest_radar_utc": "2026-12-12T23:10:00+00:00",
+  "source_url": "https://www.shmu.sk/data/data002/radar-cappi_z_2_600x480-20261212-2310-mosaic--.png",
   "mode": "fixed_basemap_overlay_v1",
   "base_map": "base_map.png",
-  "precipitation_pixels": 43272,
+  "precipitation_pixels": 44132,
   "strong_core_pixels": 0,
   "strong_core_enabled": true,
   "strong_core_rgb_threshold": {
@@ -18,7 +18,7 @@
   "motion_scope": "per_connected_component",
   "motion_min_component_pixels": 250,
   "motion_min_precip_pixels": 250,
-  "motion_candidate_components": 3,
+  "motion_candidate_components": 5,
   "motion_arrows": 3,
   "motion_core_guided_arrows": 0,
   "motion_precipitation_only_arrows": 2,
@@ -40,10 +40,10 @@
     "max_pixels": 144,
     "max_width": 16,
     "max_height": 16,
-    "detected": 140,
-    "filled": 103,
-    "filled_pixels": 374,
-    "largest_filled_pixels": 74
+    "detected": 152,
+    "filled": 120,
+    "filled_pixels": 563,
+    "largest_filled_pixels": 72
   },
   "core_motion_history_frames": 5,
   "core_motion_min_positions": 3,
@@ -53,14 +53,14 @@
     "#FF0000"
   ],
   "palette_stats": {
-    "white_pixels": 203030,
-    "black_pixels": 46321,
-    "red_pixels": 38649,
+    "white_pixels": 202237,
+    "black_pixels": 46238,
+    "red_pixels": 39525,
     "other_pixels": 0
   },
   "movement_components": [
     {
-      "area_pixels": 1431,
+      "area_pixels": 1397,
       "direction": "JV",
       "motion_source": "precipitation",
       "movement_vector_px_per_5min": {
@@ -68,27 +68,35 @@
         "vy": 6.0
       },
       "center_px": {
-        "x": 114.5,
-        "y": 209.8
+        "x": 120.4,
+        "y": 215.6
       },
-      "consistent_measurements": 5
+      "consistent_measurements": 5,
+      "temporal_previous_direction": "JV",
+      "temporal_turn_deg": 0.0,
+      "temporal_match_distance_px": 8.2,
+      "temporal_guard_action": "accepted"
     },
     {
-      "area_pixels": 896,
+      "area_pixels": 950,
       "direction": "JV",
       "motion_source": "precipitation",
       "movement_vector_px_per_5min": {
         "vx": 4.0,
-        "vy": 5.0
+        "vy": 4.0
       },
       "center_px": {
-        "x": 130.4,
-        "y": 260.8
+        "x": 135.6,
+        "y": 264.4
       },
-      "consistent_measurements": 2
+      "consistent_measurements": 3,
+      "temporal_previous_direction": "JV",
+      "temporal_turn_deg": 6.3,
+      "temporal_match_distance_px": 6.3,
+      "temporal_guard_action": "accepted"
     },
     {
-      "area_pixels": 40805,
+      "area_pixels": 32547,
       "direction": "JV",
       "motion_source": "large_front_animation",
       "movement_vector_px_per_5min": {
@@ -96,15 +104,19 @@
         "vy": 5.0
       },
       "center_px": {
-        "x": 329.7,
-        "y": 135.6
+        "x": 286.7,
+        "y": 143.0
       },
-      "consistent_measurements": 83,
-      "animation_map_share": 0.194,
-      "animation_total_vectors": 103,
-      "animation_agreeing_vectors": 83,
-      "animation_direction_consensus": 0.806,
-      "animation_phase_confidence": 1.4,
+      "consistent_measurements": 82,
+      "temporal_previous_direction": "JV",
+      "temporal_turn_deg": 0.0,
+      "temporal_match_distance_px": 43.6,
+      "temporal_guard_action": "accepted",
+      "animation_map_share": 0.155,
+      "animation_total_vectors": 94,
+      "animation_agreeing_vectors": 82,
+      "animation_direction_consensus": 0.872,
+      "animation_phase_confidence": 1.46,
       "animation_frame_pairs": 5,
       "animation_spatial_tiles": 30,
       "animation_global_rgb_vector_px_per_5min": null,
@@ -113,8 +125,8 @@
         "vy": 0.0
       },
       "animation_centroid_vector_px_per_5min": {
-        "vx": 3.19,
-        "vy": 0.9
+        "vx": 1.33,
+        "vy": 1.04
       },
       "animation_confirmations": [
         "binary_long_baseline",
