@@ -1,10 +1,10 @@
 {
-  "generated_utc": "2026-12-13T22:28:14.003808+00:00",
-  "latest_radar_utc": "2026-12-13T22:20:00+00:00",
-  "source_url": "https://www.shmu.sk/data/data002/radar-cappi_z_2_600x480-20261213-2220-mosaic--.png",
+  "generated_utc": "2026-12-13T22:33:20.174010+00:00",
+  "latest_radar_utc": "2026-12-13T22:25:00+00:00",
+  "source_url": "https://www.shmu.sk/data/data002/radar-cappi_z_2_600x480-20261213-2225-mosaic--.png",
   "mode": "fixed_basemap_overlay_v1",
   "base_map": "base_map.png",
-  "precipitation_pixels": 20693,
+  "precipitation_pixels": 20495,
   "strong_core_pixels": 0,
   "strong_core_enabled": true,
   "strong_core_rgb_threshold": {
@@ -18,7 +18,7 @@
   "motion_scope": "per_connected_component",
   "motion_min_component_pixels": 250,
   "motion_min_precip_pixels": 250,
-  "motion_candidate_components": 6,
+  "motion_candidate_components": 7,
   "motion_arrows": 4,
   "motion_core_guided_arrows": 0,
   "motion_precipitation_only_arrows": 4,
@@ -40,10 +40,10 @@
     "max_pixels": 144,
     "max_width": 16,
     "max_height": 16,
-    "detected": 57,
-    "filled": 42,
-    "filled_pixels": 145,
-    "largest_filled_pixels": 18
+    "detected": 48,
+    "filled": 37,
+    "filled_pixels": 131,
+    "largest_filled_pixels": 14
   },
   "core_motion_history_frames": 5,
   "core_motion_min_positions": 3,
@@ -53,14 +53,14 @@
     "#FF0000"
   ],
   "palette_stats": {
-    "white_pixels": 224080,
-    "black_pixels": 48231,
-    "red_pixels": 15689,
+    "white_pixels": 223943,
+    "black_pixels": 48390,
+    "red_pixels": 15667,
     "other_pixels": 0
   },
   "movement_components": [
     {
-      "area_pixels": 1838,
+      "area_pixels": 1592,
       "direction": "JV",
       "motion_source": "precipitation",
       "movement_vector_px_per_5min": {
@@ -68,27 +68,17 @@
         "vy": 4.0
       },
       "center_px": {
-        "x": 284.4,
-        "y": 148.0
+        "x": 287.9,
+        "y": 150.8
       },
-      "consistent_measurements": 5
+      "consistent_measurements": 5,
+      "temporal_previous_direction": "JV",
+      "temporal_turn_deg": 0.0,
+      "temporal_match_distance_px": 4.4,
+      "temporal_guard_action": "accepted"
     },
     {
-      "area_pixels": 1345,
-      "direction": "JV",
-      "motion_source": "precipitation",
-      "movement_vector_px_per_5min": {
-        "vx": 5.0,
-        "vy": 4.0
-      },
-      "center_px": {
-        "x": 397.1,
-        "y": 83.8
-      },
-      "consistent_measurements": 2
-    },
-    {
-      "area_pixels": 378,
+      "area_pixels": 1367,
       "direction": "JV",
       "motion_source": "precipitation",
       "movement_vector_px_per_5min": {
@@ -96,13 +86,17 @@
         "vy": 4.0
       },
       "center_px": {
-        "x": 460.2,
-        "y": 106.4
+        "x": 403.2,
+        "y": 87.9
       },
-      "consistent_measurements": 5
+      "consistent_measurements": 3,
+      "temporal_previous_direction": "JV",
+      "temporal_turn_deg": 5.0,
+      "temporal_match_distance_px": 7.3,
+      "temporal_guard_action": "accepted"
     },
     {
-      "area_pixels": 307,
+      "area_pixels": 325,
       "direction": "JV",
       "motion_source": "precipitation",
       "movement_vector_px_per_5min": {
@@ -110,10 +104,32 @@
         "vy": 4.0
       },
       "center_px": {
-        "x": 527.8,
-        "y": 118.2
+        "x": 467.2,
+        "y": 109.7
       },
-      "consistent_measurements": 2
+      "consistent_measurements": 5,
+      "temporal_previous_direction": "JV",
+      "temporal_turn_deg": 0.0,
+      "temporal_match_distance_px": 7.7,
+      "temporal_guard_action": "accepted"
+    },
+    {
+      "area_pixels": 309,
+      "direction": "JV",
+      "motion_source": "precipitation",
+      "movement_vector_px_per_5min": {
+        "vx": 6.0,
+        "vy": 4.0
+      },
+      "center_px": {
+        "x": 533.5,
+        "y": 122.1
+      },
+      "consistent_measurements": 3,
+      "temporal_previous_direction": "JV",
+      "temporal_turn_deg": 0.0,
+      "temporal_match_distance_px": 6.9,
+      "temporal_guard_action": "accepted"
     }
   ]
 }
