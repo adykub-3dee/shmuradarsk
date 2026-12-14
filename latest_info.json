@@ -1,10 +1,10 @@
 {
-  "generated_utc": "2026-12-14T04:03:23.431990+00:00",
-  "latest_radar_utc": "2026-12-14T03:55:00+00:00",
-  "source_url": "https://www.shmu.sk/data/data002/radar-cappi_z_2_600x480-20261214-0355-mosaic--.png",
+  "generated_utc": "2026-12-14T04:08:18.540670+00:00",
+  "latest_radar_utc": "2026-12-14T04:00:00+00:00",
+  "source_url": "https://www.shmu.sk/data/data002/radar-cappi_z_2_600x480-20261214-0400-mosaic--.png",
   "mode": "fixed_basemap_overlay_v1",
   "base_map": "base_map.png",
-  "precipitation_pixels": 62699,
+  "precipitation_pixels": 63706,
   "strong_core_pixels": 0,
   "strong_core_enabled": true,
   "strong_core_rgb_threshold": {
@@ -12,21 +12,21 @@
     "max_green": 130,
     "min_red_green_margin": 55
   },
-  "motion_method": "per_component_phase_correlation_plus_large_front_animation",
+  "motion_method": "per_component_phase_correlation_partial",
   "filter_min_component_pixels": 60,
   "filter_temporal_confirmation": "2/3",
   "motion_scope": "per_connected_component",
   "motion_min_component_pixels": 250,
   "motion_min_precip_pixels": 250,
   "motion_candidate_components": 3,
-  "motion_arrows": 2,
+  "motion_arrows": 1,
   "motion_core_guided_arrows": 0,
   "motion_precipitation_only_arrows": 1,
   "motion_temporal_guard_suppressed": 0,
   "motion_core_conflict_max_angle_deg": 55.0,
   "motion_temporal_turn_max_angle_deg": 60.0,
   "motion_front_fallback_arrows": 0,
-  "motion_large_front_animation_arrows": 1,
+  "motion_large_front_animation_arrows": 0,
   "front_fallback_enabled": true,
   "front_fallback_min_component_pixels": 3000,
   "front_fallback_min_share": 0.4,
@@ -40,10 +40,10 @@
     "max_pixels": 144,
     "max_width": 16,
     "max_height": 16,
-    "detected": 224,
-    "filled": 168,
-    "filled_pixels": 568,
-    "largest_filled_pixels": 48
+    "detected": 228,
+    "filled": 172,
+    "filled_pixels": 494,
+    "largest_filled_pixels": 15
   },
   "core_motion_history_frames": 5,
   "core_motion_min_positions": 3,
@@ -53,67 +53,29 @@
     "#FF0000"
   ],
   "palette_stats": {
-    "white_pixels": 186965,
-    "black_pixels": 42695,
-    "red_pixels": 58340,
+    "white_pixels": 186482,
+    "black_pixels": 42381,
+    "red_pixels": 59137,
     "other_pixels": 0
   },
   "movement_components": [
     {
-      "area_pixels": 254,
+      "area_pixels": 258,
       "direction": "JV",
       "motion_source": "precipitation",
       "movement_vector_px_per_5min": {
-        "vx": 4.0,
+        "vx": 4.5,
         "vy": 4.0
       },
       "center_px": {
-        "x": 240.9,
-        "y": 295.3
+        "x": 238.8,
+        "y": 297.8
       },
-      "consistent_measurements": 3,
+      "consistent_measurements": 2,
       "temporal_previous_direction": "JV",
-      "temporal_turn_deg": 0.0,
-      "temporal_match_distance_px": 2.9,
+      "temporal_turn_deg": 3.4,
+      "temporal_match_distance_px": 3.3,
       "temporal_guard_action": "accepted"
-    },
-    {
-      "area_pixels": 61916,
-      "direction": "JV",
-      "motion_source": "large_front_animation",
-      "movement_vector_px_per_5min": {
-        "vx": 5.0,
-        "vy": 4.0
-      },
-      "center_px": {
-        "x": 281.1,
-        "y": 154.2
-      },
-      "consistent_measurements": 56,
-      "temporal_previous_direction": "JV",
-      "temporal_turn_deg": 0.0,
-      "temporal_match_distance_px": 1.7,
-      "temporal_guard_action": "accepted",
-      "animation_map_share": 0.295,
-      "animation_total_vectors": 79,
-      "animation_agreeing_vectors": 56,
-      "animation_direction_consensus": 0.709,
-      "animation_phase_confidence": 1.252,
-      "animation_frame_pairs": 5,
-      "animation_spatial_tiles": 25,
-      "animation_global_rgb_vector_px_per_5min": null,
-      "animation_binary_long_vector_px_per_5min": {
-        "vx": 0.0,
-        "vy": 0.0
-      },
-      "animation_centroid_vector_px_per_5min": {
-        "vx": 2.16,
-        "vy": 1.27
-      },
-      "animation_confirmations": [
-        "binary_long_baseline",
-        "centroid_trend"
-      ]
     }
   ]
 }
