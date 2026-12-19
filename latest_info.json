@@ -1,10 +1,10 @@
 {
-  "generated_utc": "2026-12-19T18:33:21.657529+00:00",
-  "latest_radar_utc": "2026-12-19T18:25:00+00:00",
-  "source_url": "https://www.shmu.sk/data/data002/radar-cappi_z_2_600x480-20261219-1825-mosaic--.png",
+  "generated_utc": "2026-12-19T18:38:18.122533+00:00",
+  "latest_radar_utc": "2026-12-19T18:30:00+00:00",
+  "source_url": "https://www.shmu.sk/data/data002/radar-cappi_z_2_600x480-20261219-1830-mosaic--.png",
   "mode": "fixed_basemap_overlay_v1",
   "base_map": "base_map.png",
-  "precipitation_pixels": 14585,
+  "precipitation_pixels": 13531,
   "strong_core_pixels": 0,
   "strong_core_enabled": true,
   "strong_core_rgb_threshold": {
@@ -40,10 +40,10 @@
     "max_pixels": 144,
     "max_width": 16,
     "max_height": 16,
-    "detected": 67,
-    "filled": 60,
-    "filled_pixels": 173,
-    "largest_filled_pixels": 27
+    "detected": 69,
+    "filled": 58,
+    "filled_pixels": 196,
+    "largest_filled_pixels": 20
   },
   "core_motion_history_frames": 5,
   "core_motion_min_positions": 3,
@@ -53,44 +53,45 @@
     "#FF0000"
   ],
   "palette_stats": {
-    "white_pixels": 227683,
-    "black_pixels": 48006,
-    "red_pixels": 12311,
+    "white_pixels": 228226,
+    "black_pixels": 48133,
+    "red_pixels": 11641,
     "other_pixels": 0
   },
   "movement_components": [
     {
-      "area_pixels": 13390,
+      "area_pixels": 12580,
       "direction": "SV",
       "motion_source": "front_fallback",
       "movement_vector_px_per_5min": {
         "vx": 4.0,
-        "vy": -6.0
+        "vy": -4.0
       },
       "center_px": {
-        "x": 348.7,
-        "y": 179.9
+        "x": 353.0,
+        "y": 177.8
       },
-      "consistent_measurements": 3,
+      "consistent_measurements": 4,
       "temporal_previous_direction": "SV",
-      "temporal_turn_deg": 5.0,
-      "temporal_match_distance_px": 5.5,
+      "temporal_turn_deg": 11.3,
+      "temporal_match_distance_px": 4.8,
       "temporal_guard_action": "accepted",
-      "front_total_pixels": 14585,
-      "front_area_share": 0.918,
+      "front_total_pixels": 13531,
+      "front_area_share": 0.93,
       "front_history_frames": 5,
-      "front_phase_samples": 3,
+      "front_phase_samples": 4,
       "front_direction_consensus": 1.0,
-      "front_phase_confidence": 1.518,
+      "front_phase_confidence": 1.4,
       "front_long_baseline_vector_px_per_5min": {
         "vx": 0.0,
         "vy": 0.0
       },
       "front_centroid_vector_px_per_5min": {
-        "vx": 3.21,
-        "vy": -1.24
+        "vx": 4.59,
+        "vy": -0.83
       },
       "front_confirmations": [
+        "long_baseline_phase",
         "centroid_trend"
       ]
     }
