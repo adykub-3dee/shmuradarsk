@@ -1,10 +1,10 @@
 {
-  "generated_utc": "2026-12-19T22:04:04.297754+00:00",
-  "latest_radar_utc": "2026-12-19T21:55:00+00:00",
-  "source_url": "https://www.shmu.sk/data/data002/radar-cappi_z_2_600x480-20261219-2155-mosaic--.png",
+  "generated_utc": "2026-12-19T22:08:29.540939+00:00",
+  "latest_radar_utc": "2026-12-19T22:00:00+00:00",
+  "source_url": "https://www.shmu.sk/data/data002/radar-cappi_z_2_600x480-20261219-2200-mosaic--.png",
   "mode": "fixed_basemap_overlay_v1",
   "base_map": "base_map.png",
-  "precipitation_pixels": 5859,
+  "precipitation_pixels": 5851,
   "strong_core_pixels": 0,
   "strong_core_enabled": true,
   "strong_core_rgb_threshold": {
@@ -18,7 +18,7 @@
   "motion_scope": "per_connected_component",
   "motion_min_component_pixels": 250,
   "motion_min_precip_pixels": 250,
-  "motion_candidate_components": 3,
+  "motion_candidate_components": 5,
   "motion_arrows": 2,
   "motion_core_guided_arrows": 0,
   "motion_precipitation_only_arrows": 2,
@@ -40,9 +40,9 @@
     "max_pixels": 144,
     "max_width": 16,
     "max_height": 16,
-    "detected": 10,
-    "filled": 10,
-    "filled_pixels": 52,
+    "detected": 14,
+    "filled": 14,
+    "filled_pixels": 40,
     "largest_filled_pixels": 14
   },
   "core_motion_history_frames": 5,
@@ -53,28 +53,14 @@
     "#FF0000"
   ],
   "palette_stats": {
-    "white_pixels": 235041,
-    "black_pixels": 49539,
-    "red_pixels": 3420,
+    "white_pixels": 234913,
+    "black_pixels": 49591,
+    "red_pixels": 3496,
     "other_pixels": 0
   },
   "movement_components": [
     {
-      "area_pixels": 2336,
-      "direction": "SV",
-      "motion_source": "precipitation",
-      "movement_vector_px_per_5min": {
-        "vx": 4.0,
-        "vy": -5.0
-      },
-      "center_px": {
-        "x": 489.4,
-        "y": 171.3
-      },
-      "consistent_measurements": 4
-    },
-    {
-      "area_pixels": 381,
+      "area_pixels": 2217,
       "direction": "SV",
       "motion_source": "precipitation",
       "movement_vector_px_per_5min": {
@@ -82,10 +68,32 @@
         "vy": -6.0
       },
       "center_px": {
-        "x": 413.1,
-        "y": 132.5
+        "x": 491.5,
+        "y": 166.6
       },
-      "consistent_measurements": 5
+      "consistent_measurements": 4,
+      "temporal_previous_direction": "SV",
+      "temporal_turn_deg": 5.0,
+      "temporal_match_distance_px": 5.2,
+      "temporal_guard_action": "accepted"
+    },
+    {
+      "area_pixels": 269,
+      "direction": "SV",
+      "motion_source": "precipitation",
+      "movement_vector_px_per_5min": {
+        "vx": 4.0,
+        "vy": -6.0
+      },
+      "center_px": {
+        "x": 415.7,
+        "y": 126.2
+      },
+      "consistent_measurements": 4,
+      "temporal_previous_direction": "SV",
+      "temporal_turn_deg": 0.0,
+      "temporal_match_distance_px": 6.8,
+      "temporal_guard_action": "accepted"
     }
   ]
 }
