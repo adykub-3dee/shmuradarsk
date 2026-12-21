@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-21T03:08:42.041882+00:00",
-  "latest_radar_utc": "2026-12-21T03:00:00+00:00",
-  "source_url": "https://www.shmu.sk/data/data002/radar-cappi_z_2_600x480-20261221-0300-mosaic--.png",
+  "generated_utc": "2026-12-21T03:13:26.499381+00:00",
+  "latest_radar_utc": "2026-12-21T03:05:00+00:00",
+  "source_url": "https://www.shmu.sk/data/data002/radar-cappi_z_2_600x480-20261221-0305-mosaic--.png",
   "mode": "fixed_basemap_overlay_v1",
   "base_map": "base_map.png",
-  "precipitation_pixels": 42555,
-  "strong_core_pixels": 52,
+  "precipitation_pixels": 43414,
+  "strong_core_pixels": 0,
   "strong_core_enabled": true,
   "strong_core_rgb_threshold": {
     "min_red": 170,
@@ -18,11 +18,11 @@
   "motion_scope": "per_connected_component",
   "motion_min_component_pixels": 250,
   "motion_min_precip_pixels": 250,
-  "motion_candidate_components": 4,
+  "motion_candidate_components": 2,
   "motion_arrows": 2,
   "motion_core_guided_arrows": 0,
   "motion_precipitation_only_arrows": 1,
-  "motion_temporal_guard_suppressed": 1,
+  "motion_temporal_guard_suppressed": 0,
   "motion_core_conflict_max_angle_deg": 55.0,
   "motion_temporal_turn_max_angle_deg": 60.0,
   "motion_front_fallback_arrows": 0,
@@ -40,10 +40,10 @@
     "max_pixels": 144,
     "max_width": 16,
     "max_height": 16,
-    "detected": 150,
-    "filled": 128,
-    "filled_pixels": 477,
-    "largest_filled_pixels": 58
+    "detected": 152,
+    "filled": 129,
+    "filled_pixels": 414,
+    "largest_filled_pixels": 32
   },
   "core_motion_history_frames": 5,
   "core_motion_min_positions": 3,
@@ -53,28 +53,32 @@
     "#FF0000"
   ],
   "palette_stats": {
-    "white_pixels": 203262,
-    "black_pixels": 46195,
-    "red_pixels": 38543,
+    "white_pixels": 202665,
+    "black_pixels": 46200,
+    "red_pixels": 39135,
     "other_pixels": 0
   },
   "movement_components": [
     {
-      "area_pixels": 394,
+      "area_pixels": 385,
       "direction": "SV",
       "motion_source": "precipitation",
       "movement_vector_px_per_5min": {
-        "vx": 3.0,
+        "vx": 2.0,
         "vy": -4.0
       },
       "center_px": {
-        "x": 68.7,
-        "y": 229.3
+        "x": 72.1,
+        "y": 225.4
       },
-      "consistent_measurements": 2
+      "consistent_measurements": 3,
+      "temporal_previous_direction": "SV",
+      "temporal_turn_deg": 10.3,
+      "temporal_match_distance_px": 5.1,
+      "temporal_guard_action": "accepted"
     },
     {
-      "area_pixels": 38487,
+      "area_pixels": 42066,
       "direction": "S",
       "motion_source": "large_front_animation",
       "movement_vector_px_per_5min": {
@@ -82,31 +86,32 @@
         "vy": -5.0
       },
       "center_px": {
-        "x": 241.3,
-        "y": 185.8
+        "x": 246.4,
+        "y": 185.0
       },
-      "consistent_measurements": 42,
-      "temporal_previous_direction": "SV",
-      "temporal_turn_deg": 1.4,
-      "temporal_match_distance_px": 56.2,
+      "consistent_measurements": 47,
+      "temporal_previous_direction": "S",
+      "temporal_turn_deg": 0.0,
+      "temporal_match_distance_px": 5.2,
       "temporal_guard_action": "accepted",
-      "animation_map_share": 0.183,
-      "animation_total_vectors": 53,
-      "animation_agreeing_vectors": 42,
-      "animation_direction_consensus": 0.792,
-      "animation_phase_confidence": 1.244,
+      "animation_map_share": 0.2,
+      "animation_total_vectors": 69,
+      "animation_agreeing_vectors": 47,
+      "animation_direction_consensus": 0.681,
+      "animation_phase_confidence": 1.385,
       "animation_frame_pairs": 5,
       "animation_spatial_tiles": 19,
       "animation_global_rgb_vector_px_per_5min": null,
       "animation_binary_long_vector_px_per_5min": {
         "vx": 0.0,
-        "vy": 0.0
+        "vy": -4.0
       },
       "animation_centroid_vector_px_per_5min": {
-        "vx": -0.46,
-        "vy": -1.38
+        "vx": -0.78,
+        "vy": -1.39
       },
       "animation_confirmations": [
+        "binary_long_baseline",
         "centroid_trend"
       ]
     }
