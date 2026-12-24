@@ -1,10 +1,10 @@
 {
-  "generated_utc": "2026-12-24T14:18:24.268775+00:00",
-  "latest_radar_utc": "2026-12-24T14:10:00+00:00",
-  "source_url": "https://www.shmu.sk/data/data002/radar-cappi_z_2_600x480-20261224-1410-mosaic--.png",
+  "generated_utc": "2026-12-24T14:23:28.425675+00:00",
+  "latest_radar_utc": "2026-12-24T14:15:00+00:00",
+  "source_url": "https://www.shmu.sk/data/data002/radar-cappi_z_2_600x480-20261224-1415-mosaic--.png",
   "mode": "fixed_basemap_overlay_v1",
   "base_map": "base_map.png",
-  "precipitation_pixels": 60564,
+  "precipitation_pixels": 59495,
   "strong_core_pixels": 0,
   "strong_core_enabled": true,
   "strong_core_rgb_threshold": {
@@ -18,7 +18,7 @@
   "motion_scope": "per_connected_component",
   "motion_min_component_pixels": 250,
   "motion_min_precip_pixels": 250,
-  "motion_candidate_components": 2,
+  "motion_candidate_components": 3,
   "motion_arrows": 1,
   "motion_core_guided_arrows": 0,
   "motion_precipitation_only_arrows": 1,
@@ -40,10 +40,10 @@
     "max_pixels": 144,
     "max_width": 16,
     "max_height": 16,
-    "detected": 286,
-    "filled": 228,
-    "filled_pixels": 713,
-    "largest_filled_pixels": 25
+    "detected": 314,
+    "filled": 252,
+    "filled_pixels": 928,
+    "largest_filled_pixels": 86
   },
   "core_motion_history_frames": 5,
   "core_motion_min_positions": 3,
@@ -53,25 +53,29 @@
     "#FF0000"
   ],
   "palette_stats": {
-    "white_pixels": 188242,
-    "black_pixels": 42417,
-    "red_pixels": 57341,
+    "white_pixels": 189088,
+    "black_pixels": 42394,
+    "red_pixels": 56518,
     "other_pixels": 0
   },
   "movement_components": [
     {
-      "area_pixels": 1309,
+      "area_pixels": 1136,
       "direction": "JV",
       "motion_source": "precipitation",
       "movement_vector_px_per_5min": {
         "vx": 4.0,
-        "vy": 3.0
+        "vy": 4.0
       },
       "center_px": {
-        "x": 164.8,
-        "y": 152.6
+        "x": 165.3,
+        "y": 157.7
       },
-      "consistent_measurements": 2
+      "consistent_measurements": 3,
+      "temporal_previous_direction": "JV",
+      "temporal_turn_deg": 8.1,
+      "temporal_match_distance_px": 5.1,
+      "temporal_guard_action": "accepted"
     }
   ]
 }
