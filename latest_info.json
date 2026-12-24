@@ -1,10 +1,10 @@
 {
-  "generated_utc": "2026-12-24T21:18:20.590809+00:00",
-  "latest_radar_utc": "2026-12-24T21:10:00+00:00",
-  "source_url": "https://www.shmu.sk/data/data002/radar-cappi_z_2_600x480-20261224-2110-mosaic--.png",
+  "generated_utc": "2026-12-24T21:23:18.619098+00:00",
+  "latest_radar_utc": "2026-12-24T21:15:00+00:00",
+  "source_url": "https://www.shmu.sk/data/data002/radar-cappi_z_2_600x480-20261224-2115-mosaic--.png",
   "mode": "fixed_basemap_overlay_v1",
   "base_map": "base_map.png",
-  "precipitation_pixels": 16952,
+  "precipitation_pixels": 16095,
   "strong_core_pixels": 0,
   "strong_core_enabled": true,
   "strong_core_rgb_threshold": {
@@ -40,10 +40,10 @@
     "max_pixels": 144,
     "max_width": 16,
     "max_height": 16,
-    "detected": 72,
-    "filled": 65,
-    "filled_pixels": 194,
-    "largest_filled_pixels": 29
+    "detected": 83,
+    "filled": 77,
+    "filled_pixels": 211,
+    "largest_filled_pixels": 24
   },
   "core_motion_history_frames": 5,
   "core_motion_min_positions": 3,
@@ -53,14 +53,14 @@
     "#FF0000"
   ],
   "palette_stats": {
-    "white_pixels": 227135,
-    "black_pixels": 48425,
-    "red_pixels": 12440,
+    "white_pixels": 227459,
+    "black_pixels": 48342,
+    "red_pixels": 12199,
     "other_pixels": 0
   },
   "movement_components": [
     {
-      "area_pixels": 2243,
+      "area_pixels": 2230,
       "direction": "JV",
       "motion_source": "precipitation",
       "movement_vector_px_per_5min": {
@@ -68,13 +68,13 @@
         "vy": 2.0
       },
       "center_px": {
-        "x": 321.1,
-        "y": 100.8
+        "x": 325.6,
+        "y": 100.0
       },
-      "consistent_measurements": 4,
+      "consistent_measurements": 3,
       "temporal_previous_direction": "JV",
       "temporal_turn_deg": 0.0,
-      "temporal_match_distance_px": 4.0,
+      "temporal_match_distance_px": 4.6,
       "temporal_guard_action": "accepted"
     }
   ]
