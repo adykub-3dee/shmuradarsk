@@ -1,10 +1,10 @@
 {
-  "generated_utc": "2026-12-24T06:18:19.899512+00:00",
-  "latest_radar_utc": "2026-12-24T06:10:00+00:00",
-  "source_url": "https://www.shmu.sk/data/data002/radar-cappi_z_2_600x480-20261224-0610-mosaic--.png",
+  "generated_utc": "2026-12-24T06:23:37.810478+00:00",
+  "latest_radar_utc": "2026-12-24T06:15:00+00:00",
+  "source_url": "https://www.shmu.sk/data/data002/radar-cappi_z_2_600x480-20261224-0615-mosaic--.png",
   "mode": "fixed_basemap_overlay_v1",
   "base_map": "base_map.png",
-  "precipitation_pixels": 12444,
+  "precipitation_pixels": 12836,
   "strong_core_pixels": 0,
   "strong_core_enabled": true,
   "strong_core_rgb_threshold": {
@@ -19,9 +19,9 @@
   "motion_min_component_pixels": 250,
   "motion_min_precip_pixels": 250,
   "motion_candidate_components": 4,
-  "motion_arrows": 1,
+  "motion_arrows": 2,
   "motion_core_guided_arrows": 0,
-  "motion_precipitation_only_arrows": 1,
+  "motion_precipitation_only_arrows": 2,
   "motion_temporal_guard_suppressed": 0,
   "motion_core_conflict_max_angle_deg": 55.0,
   "motion_temporal_turn_max_angle_deg": 60.0,
@@ -42,7 +42,7 @@
     "max_height": 16,
     "detected": 47,
     "filled": 34,
-    "filled_pixels": 78,
+    "filled_pixels": 85,
     "largest_filled_pixels": 9
   },
   "core_motion_history_frames": 5,
@@ -53,14 +53,28 @@
     "#FF0000"
   ],
   "palette_stats": {
-    "white_pixels": 228904,
-    "black_pixels": 48391,
-    "red_pixels": 10705,
+    "white_pixels": 228594,
+    "black_pixels": 48406,
+    "red_pixels": 11000,
     "other_pixels": 0
   },
   "movement_components": [
     {
-      "area_pixels": 319,
+      "area_pixels": 949,
+      "direction": "JV",
+      "motion_source": "precipitation",
+      "movement_vector_px_per_5min": {
+        "vx": 4.0,
+        "vy": 2.0
+      },
+      "center_px": {
+        "x": 143.4,
+        "y": 281.8
+      },
+      "consistent_measurements": 2
+    },
+    {
+      "area_pixels": 306,
       "direction": "V",
       "motion_source": "precipitation",
       "movement_vector_px_per_5min": {
@@ -68,8 +82,8 @@
         "vy": 0.0
       },
       "center_px": {
-        "x": 206.1,
-        "y": 242.8
+        "x": 210.3,
+        "y": 242.7
       },
       "consistent_measurements": 4,
       "temporal_previous_direction": "V",
