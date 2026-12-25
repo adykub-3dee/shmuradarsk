@@ -1,10 +1,10 @@
 {
-  "generated_utc": "2026-12-25T00:29:20.428056+00:00",
-  "latest_radar_utc": "2026-12-25T00:20:00+00:00",
-  "source_url": "https://www.shmu.sk/data/data002/radar-cappi_z_2_600x480-20261225-0020-mosaic--.png",
+  "generated_utc": "2026-12-25T00:33:19.529732+00:00",
+  "latest_radar_utc": "2026-12-25T00:25:00+00:00",
+  "source_url": "https://www.shmu.sk/data/data002/radar-cappi_z_2_600x480-20261225-0025-mosaic--.png",
   "mode": "fixed_basemap_overlay_v1",
   "base_map": "base_map.png",
-  "precipitation_pixels": 10241,
+  "precipitation_pixels": 10394,
   "strong_core_pixels": 0,
   "strong_core_enabled": true,
   "strong_core_rgb_threshold": {
@@ -12,16 +12,16 @@
     "max_green": 130,
     "min_red_green_margin": 55
   },
-  "motion_method": "per_component_phase_correlation_partial",
+  "motion_method": "component_motion_not_reliable",
   "filter_min_component_pixels": 60,
   "filter_temporal_confirmation": "2/3",
   "motion_scope": "per_connected_component",
   "motion_min_component_pixels": 250,
   "motion_min_precip_pixels": 250,
   "motion_candidate_components": 5,
-  "motion_arrows": 2,
+  "motion_arrows": 0,
   "motion_core_guided_arrows": 0,
-  "motion_precipitation_only_arrows": 2,
+  "motion_precipitation_only_arrows": 0,
   "motion_temporal_guard_suppressed": 0,
   "motion_core_conflict_max_angle_deg": 55.0,
   "motion_temporal_turn_max_angle_deg": 60.0,
@@ -40,10 +40,10 @@
     "max_pixels": 144,
     "max_width": 16,
     "max_height": 16,
-    "detected": 35,
-    "filled": 29,
-    "filled_pixels": 73,
-    "largest_filled_pixels": 9
+    "detected": 36,
+    "filled": 30,
+    "filled_pixels": 136,
+    "largest_filled_pixels": 26
   },
   "core_motion_history_frames": 5,
   "core_motion_min_positions": 3,
@@ -53,39 +53,9 @@
     "#FF0000"
   ],
   "palette_stats": {
-    "white_pixels": 231521,
-    "black_pixels": 49244,
-    "red_pixels": 7235,
+    "white_pixels": 231410,
+    "black_pixels": 48771,
+    "red_pixels": 7819,
     "other_pixels": 0
-  },
-  "movement_components": [
-    {
-      "area_pixels": 594,
-      "direction": "J",
-      "motion_source": "precipitation",
-      "movement_vector_px_per_5min": {
-        "vx": 0.0,
-        "vy": 3.0
-      },
-      "center_px": {
-        "x": 344.2,
-        "y": 194.1
-      },
-      "consistent_measurements": 2
-    },
-    {
-      "area_pixels": 286,
-      "direction": "JV",
-      "motion_source": "precipitation",
-      "movement_vector_px_per_5min": {
-        "vx": 2.0,
-        "vy": 2.0
-      },
-      "center_px": {
-        "x": 422.7,
-        "y": 129.9
-      },
-      "consistent_measurements": 3
-    }
-  ]
+  }
 }
