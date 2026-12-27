@@ -1,10 +1,10 @@
 {
-  "generated_utc": "2026-12-27T14:33:20.101308+00:00",
-  "latest_radar_utc": "2026-12-27T14:25:00+00:00",
-  "source_url": "https://www.shmu.sk/data/data002/radar-cappi_z_2_600x480-20261227-1425-mosaic--.png",
+  "generated_utc": "2026-12-27T14:38:17.627959+00:00",
+  "latest_radar_utc": "2026-12-27T14:30:00+00:00",
+  "source_url": "https://www.shmu.sk/data/data002/radar-cappi_z_2_600x480-20261227-1430-mosaic--.png",
   "mode": "fixed_basemap_overlay_v1",
   "base_map": "base_map.png",
-  "precipitation_pixels": 4919,
+  "precipitation_pixels": 5469,
   "strong_core_pixels": 0,
   "strong_core_enabled": true,
   "strong_core_rgb_threshold": {
@@ -40,10 +40,10 @@
     "max_pixels": 144,
     "max_width": 16,
     "max_height": 16,
-    "detected": 13,
-    "filled": 12,
-    "filled_pixels": 27,
-    "largest_filled_pixels": 6
+    "detected": 17,
+    "filled": 16,
+    "filled_pixels": 44,
+    "largest_filled_pixels": 14
   },
   "core_motion_history_frames": 5,
   "core_motion_min_positions": 3,
@@ -53,9 +53,9 @@
     "#FF0000"
   ],
   "palette_stats": {
-    "white_pixels": 235033,
-    "black_pixels": 49508,
-    "red_pixels": 3459,
+    "white_pixels": 234679,
+    "black_pixels": 49494,
+    "red_pixels": 3827,
     "other_pixels": 0
   }
 }
