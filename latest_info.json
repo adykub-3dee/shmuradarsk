@@ -1,10 +1,10 @@
 {
-  "generated_utc": "2026-12-28T12:03:28.517545+00:00",
-  "latest_radar_utc": "2026-12-28T11:55:00+00:00",
-  "source_url": "https://www.shmu.sk/data/data002/radar-cappi_z_2_600x480-20261228-1155-mosaic--.png",
+  "generated_utc": "2026-12-28T12:08:18.391873+00:00",
+  "latest_radar_utc": "2026-12-28T12:00:00+00:00",
+  "source_url": "https://www.shmu.sk/data/data002/radar-cappi_z_2_600x480-20261228-1200-mosaic--.png",
   "mode": "fixed_basemap_overlay_v1",
   "base_map": "base_map.png",
-  "precipitation_pixels": 39386,
+  "precipitation_pixels": 39661,
   "strong_core_pixels": 0,
   "strong_core_enabled": true,
   "strong_core_rgb_threshold": {
@@ -12,16 +12,16 @@
     "max_green": 130,
     "min_red_green_margin": 55
   },
-  "motion_method": "per_component_phase_correlation_plus_large_front_animation",
+  "motion_method": "large_front_animation_only",
   "filter_min_component_pixels": 60,
   "filter_temporal_confirmation": "2/3",
   "motion_scope": "per_connected_component",
   "motion_min_component_pixels": 250,
   "motion_min_precip_pixels": 250,
-  "motion_candidate_components": 11,
-  "motion_arrows": 2,
+  "motion_candidate_components": 8,
+  "motion_arrows": 1,
   "motion_core_guided_arrows": 0,
-  "motion_precipitation_only_arrows": 1,
+  "motion_precipitation_only_arrows": 0,
   "motion_temporal_guard_suppressed": 0,
   "motion_core_conflict_max_angle_deg": 55.0,
   "motion_temporal_turn_max_angle_deg": 60.0,
@@ -40,10 +40,10 @@
     "max_pixels": 144,
     "max_width": 16,
     "max_height": 16,
-    "detected": 91,
-    "filled": 73,
-    "filled_pixels": 272,
-    "largest_filled_pixels": 43
+    "detected": 110,
+    "filled": 95,
+    "filled_pixels": 366,
+    "largest_filled_pixels": 53
   },
   "core_motion_history_frames": 5,
   "core_motion_min_positions": 3,
@@ -53,32 +53,14 @@
     "#FF0000"
   ],
   "palette_stats": {
-    "white_pixels": 209365,
-    "black_pixels": 46279,
-    "red_pixels": 32356,
+    "white_pixels": 209696,
+    "black_pixels": 46063,
+    "red_pixels": 32241,
     "other_pixels": 0
   },
   "movement_components": [
     {
-      "area_pixels": 459,
-      "direction": "JV",
-      "motion_source": "precipitation",
-      "movement_vector_px_per_5min": {
-        "vx": 5.0,
-        "vy": 5.0
-      },
-      "center_px": {
-        "x": 391.0,
-        "y": 143.0
-      },
-      "consistent_measurements": 2,
-      "temporal_previous_direction": "V",
-      "temporal_turn_deg": 45.0,
-      "temporal_match_distance_px": 8.0,
-      "temporal_guard_action": "accepted"
-    },
-    {
-      "area_pixels": 24459,
+      "area_pixels": 32056,
       "direction": "JV",
       "motion_source": "large_front_animation",
       "movement_vector_px_per_5min": {
@@ -86,29 +68,29 @@
         "vy": 4.0
       },
       "center_px": {
-        "x": 230.1,
-        "y": 178.8
+        "x": 200.6,
+        "y": 192.9
       },
-      "consistent_measurements": 62,
+      "consistent_measurements": 78,
       "temporal_previous_direction": "JV",
       "temporal_turn_deg": 0.0,
-      "temporal_match_distance_px": 5.1,
+      "temporal_match_distance_px": 32.7,
       "temporal_guard_action": "accepted",
-      "animation_map_share": 0.116,
-      "animation_total_vectors": 73,
-      "animation_agreeing_vectors": 62,
-      "animation_direction_consensus": 0.849,
-      "animation_phase_confidence": 1.35,
+      "animation_map_share": 0.153,
+      "animation_total_vectors": 96,
+      "animation_agreeing_vectors": 78,
+      "animation_direction_consensus": 0.812,
+      "animation_phase_confidence": 1.43,
       "animation_frame_pairs": 5,
-      "animation_spatial_tiles": 22,
+      "animation_spatial_tiles": 29,
       "animation_global_rgb_vector_px_per_5min": null,
       "animation_binary_long_vector_px_per_5min": {
         "vx": 0.0,
         "vy": 0.0
       },
       "animation_centroid_vector_px_per_5min": {
-        "vx": 1.0,
-        "vy": 0.19
+        "vx": 1.46,
+        "vy": 0.03
       },
       "animation_confirmations": [
         "binary_long_baseline",
