@@ -1,10 +1,10 @@
 {
-  "generated_utc": "2026-12-28T16:43:18.948997+00:00",
-  "latest_radar_utc": "2026-12-28T16:35:00+00:00",
-  "source_url": "https://www.shmu.sk/data/data002/radar-cappi_z_2_600x480-20261228-1635-mosaic--.png",
+  "generated_utc": "2026-12-28T16:48:24.812763+00:00",
+  "latest_radar_utc": "2026-12-28T16:40:00+00:00",
+  "source_url": "https://www.shmu.sk/data/data002/radar-cappi_z_2_600x480-20261228-1640-mosaic--.png",
   "mode": "fixed_basemap_overlay_v1",
   "base_map": "base_map.png",
-  "precipitation_pixels": 36118,
+  "precipitation_pixels": 37344,
   "strong_core_pixels": 0,
   "strong_core_enabled": true,
   "strong_core_rgb_threshold": {
@@ -18,10 +18,10 @@
   "motion_scope": "per_connected_component",
   "motion_min_component_pixels": 250,
   "motion_min_precip_pixels": 250,
-  "motion_candidate_components": 8,
-  "motion_arrows": 3,
+  "motion_candidate_components": 6,
+  "motion_arrows": 4,
   "motion_core_guided_arrows": 0,
-  "motion_precipitation_only_arrows": 3,
+  "motion_precipitation_only_arrows": 4,
   "motion_temporal_guard_suppressed": 0,
   "motion_core_conflict_max_angle_deg": 55.0,
   "motion_temporal_turn_max_angle_deg": 60.0,
@@ -40,10 +40,10 @@
     "max_pixels": 144,
     "max_width": 16,
     "max_height": 16,
-    "detected": 91,
-    "filled": 77,
-    "filled_pixels": 198,
-    "largest_filled_pixels": 15
+    "detected": 128,
+    "filled": 114,
+    "filled_pixels": 499,
+    "largest_filled_pixels": 130
   },
   "core_motion_history_frames": 5,
   "core_motion_min_positions": 3,
@@ -53,14 +53,14 @@
     "#FF0000"
   ],
   "palette_stats": {
-    "white_pixels": 212776,
-    "black_pixels": 46921,
-    "red_pixels": 28303,
+    "white_pixels": 211453,
+    "black_pixels": 47343,
+    "red_pixels": 29204,
     "other_pixels": 0
   },
   "movement_components": [
     {
-      "area_pixels": 21414,
+      "area_pixels": 16937,
       "direction": "JV",
       "motion_source": "precipitation",
       "movement_vector_px_per_5min": {
@@ -68,35 +68,17 @@
         "vy": 4.0
       },
       "center_px": {
-        "x": 364.0,
-        "y": 108.1
-      },
-      "consistent_measurements": 4,
-      "temporal_previous_direction": "JV",
-      "temporal_turn_deg": 0.0,
-      "temporal_match_distance_px": 2.1,
-      "temporal_guard_action": "accepted"
-    },
-    {
-      "area_pixels": 8012,
-      "direction": "JV",
-      "motion_source": "precipitation",
-      "movement_vector_px_per_5min": {
-        "vx": 6.0,
-        "vy": 6.0
-      },
-      "center_px": {
-        "x": 171.0,
-        "y": 224.0
+        "x": 326.4,
+        "y": 104.9
       },
       "consistent_measurements": 5,
       "temporal_previous_direction": "JV",
       "temporal_turn_deg": 0.0,
-      "temporal_match_distance_px": 8.6,
+      "temporal_match_distance_px": 37.7,
       "temporal_guard_action": "accepted"
     },
     {
-      "area_pixels": 2797,
+      "area_pixels": 8284,
       "direction": "JV",
       "motion_source": "precipitation",
       "movement_vector_px_per_5min": {
@@ -104,14 +86,46 @@
         "vy": 6.0
       },
       "center_px": {
-        "x": 103.6,
-        "y": 238.1
+        "x": 179.4,
+        "y": 214.7
+      },
+      "consistent_measurements": 5,
+      "temporal_previous_direction": "JV",
+      "temporal_turn_deg": 0.0,
+      "temporal_match_distance_px": 12.5,
+      "temporal_guard_action": "accepted"
+    },
+    {
+      "area_pixels": 2648,
+      "direction": "JV",
+      "motion_source": "precipitation",
+      "movement_vector_px_per_5min": {
+        "vx": 6.0,
+        "vy": 6.0
+      },
+      "center_px": {
+        "x": 104.8,
+        "y": 244.6
       },
       "consistent_measurements": 4,
       "temporal_previous_direction": "JV",
       "temporal_turn_deg": 0.0,
-      "temporal_match_distance_px": 8.4,
+      "temporal_match_distance_px": 6.6,
       "temporal_guard_action": "accepted"
+    },
+    {
+      "area_pixels": 442,
+      "direction": "JV",
+      "motion_source": "precipitation",
+      "movement_vector_px_per_5min": {
+        "vx": 7.0,
+        "vy": 6.0
+      },
+      "center_px": {
+        "x": 96.1,
+        "y": 203.0
+      },
+      "consistent_measurements": 2
     }
   ]
 }
