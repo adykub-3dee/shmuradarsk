@@ -1,10 +1,10 @@
 {
-  "generated_utc": "2026-12-28T14:48:57.795973+00:00",
-  "latest_radar_utc": "2026-12-28T14:40:00+00:00",
-  "source_url": "https://www.shmu.sk/data/data002/radar-cappi_z_2_600x480-20261228-1440-mosaic--.png",
+  "generated_utc": "2026-12-28T14:53:27.001024+00:00",
+  "latest_radar_utc": "2026-12-28T14:45:00+00:00",
+  "source_url": "https://www.shmu.sk/data/data002/radar-cappi_z_2_600x480-20261228-1445-mosaic--.png",
   "mode": "fixed_basemap_overlay_v1",
   "base_map": "base_map.png",
-  "precipitation_pixels": 39488,
+  "precipitation_pixels": 39912,
   "strong_core_pixels": 0,
   "strong_core_enabled": true,
   "strong_core_rgb_threshold": {
@@ -18,7 +18,7 @@
   "motion_scope": "per_connected_component",
   "motion_min_component_pixels": 250,
   "motion_min_precip_pixels": 250,
-  "motion_candidate_components": 6,
+  "motion_candidate_components": 9,
   "motion_arrows": 3,
   "motion_core_guided_arrows": 0,
   "motion_precipitation_only_arrows": 2,
@@ -42,8 +42,8 @@
     "max_height": 16,
     "detected": 77,
     "filled": 68,
-    "filled_pixels": 372,
-    "largest_filled_pixels": 88
+    "filled_pixels": 268,
+    "largest_filled_pixels": 81
   },
   "core_motion_history_frames": 5,
   "core_motion_min_positions": 3,
@@ -53,14 +53,14 @@
     "#FF0000"
   ],
   "palette_stats": {
-    "white_pixels": 208698,
-    "black_pixels": 46775,
-    "red_pixels": 32527,
+    "white_pixels": 208577,
+    "black_pixels": 46651,
+    "red_pixels": 32772,
     "other_pixels": 0
   },
   "movement_components": [
     {
-      "area_pixels": 3778,
+      "area_pixels": 3177,
       "direction": "JV",
       "motion_source": "precipitation",
       "movement_vector_px_per_5min": {
@@ -68,13 +68,17 @@
         "vy": 4.0
       },
       "center_px": {
-        "x": 510.7,
-        "y": 99.2
+        "x": 505.7,
+        "y": 99.3
       },
-      "consistent_measurements": 5
+      "consistent_measurements": 5,
+      "temporal_previous_direction": "JV",
+      "temporal_turn_deg": 0.0,
+      "temporal_match_distance_px": 5.0,
+      "temporal_guard_action": "accepted"
     },
     {
-      "area_pixels": 1705,
+      "area_pixels": 1677,
       "direction": "JV",
       "motion_source": "precipitation",
       "movement_vector_px_per_5min": {
@@ -82,29 +86,37 @@
         "vy": 4.0
       },
       "center_px": {
-        "x": 421.7,
-        "y": 111.7
+        "x": 425.9,
+        "y": 115.6
       },
-      "consistent_measurements": 2
+      "consistent_measurements": 2,
+      "temporal_previous_direction": "JV",
+      "temporal_turn_deg": 0.0,
+      "temporal_match_distance_px": 5.7,
+      "temporal_guard_action": "accepted"
     },
     {
-      "area_pixels": 28418,
+      "area_pixels": 27798,
       "direction": "JV",
       "motion_source": "large_front_animation",
       "movement_vector_px_per_5min": {
-        "vx": 5.0,
+        "vx": 6.0,
         "vy": 5.0
       },
       "center_px": {
-        "x": 195.2,
-        "y": 207.4
+        "x": 198.7,
+        "y": 209.1
       },
-      "consistent_measurements": 63,
-      "animation_map_share": 0.135,
-      "animation_total_vectors": 91,
-      "animation_agreeing_vectors": 63,
-      "animation_direction_consensus": 0.692,
-      "animation_phase_confidence": 1.471,
+      "consistent_measurements": 59,
+      "temporal_previous_direction": "JV",
+      "temporal_turn_deg": 5.2,
+      "temporal_match_distance_px": 3.9,
+      "temporal_guard_action": "accepted",
+      "animation_map_share": 0.132,
+      "animation_total_vectors": 75,
+      "animation_agreeing_vectors": 59,
+      "animation_direction_consensus": 0.787,
+      "animation_phase_confidence": 1.405,
       "animation_frame_pairs": 5,
       "animation_spatial_tiles": 23,
       "animation_global_rgb_vector_px_per_5min": null,
@@ -113,8 +125,8 @@
         "vy": 0.0
       },
       "animation_centroid_vector_px_per_5min": {
-        "vx": 3.01,
-        "vy": 0.47
+        "vx": 3.31,
+        "vy": -0.09
       },
       "animation_confirmations": [
         "binary_long_baseline",
