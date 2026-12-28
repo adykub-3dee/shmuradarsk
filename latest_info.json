@@ -1,10 +1,10 @@
 {
-  "generated_utc": "2026-12-28T22:23:18.476660+00:00",
-  "latest_radar_utc": "2026-12-28T22:15:00+00:00",
-  "source_url": "https://www.shmu.sk/data/data002/radar-cappi_z_2_600x480-20261228-2215-mosaic--.png",
+  "generated_utc": "2026-12-28T22:28:23.531361+00:00",
+  "latest_radar_utc": "2026-12-28T22:20:00+00:00",
+  "source_url": "https://www.shmu.sk/data/data002/radar-cappi_z_2_600x480-20261228-2220-mosaic--.png",
   "mode": "fixed_basemap_overlay_v1",
   "base_map": "base_map.png",
-  "precipitation_pixels": 9958,
+  "precipitation_pixels": 9896,
   "strong_core_pixels": 0,
   "strong_core_enabled": true,
   "strong_core_rgb_threshold": {
@@ -18,10 +18,10 @@
   "motion_scope": "per_connected_component",
   "motion_min_component_pixels": 250,
   "motion_min_precip_pixels": 250,
-  "motion_candidate_components": 5,
-  "motion_arrows": 3,
+  "motion_candidate_components": 6,
+  "motion_arrows": 4,
   "motion_core_guided_arrows": 0,
-  "motion_precipitation_only_arrows": 3,
+  "motion_precipitation_only_arrows": 4,
   "motion_temporal_guard_suppressed": 0,
   "motion_core_conflict_max_angle_deg": 55.0,
   "motion_temporal_turn_max_angle_deg": 60.0,
@@ -40,10 +40,10 @@
     "max_pixels": 144,
     "max_width": 16,
     "max_height": 16,
-    "detected": 37,
-    "filled": 31,
-    "filled_pixels": 121,
-    "largest_filled_pixels": 26
+    "detected": 16,
+    "filled": 13,
+    "filled_pixels": 50,
+    "largest_filled_pixels": 15
   },
   "core_motion_history_frames": 5,
   "core_motion_min_positions": 3,
@@ -53,14 +53,28 @@
     "#FF0000"
   ],
   "palette_stats": {
-    "white_pixels": 231505,
-    "black_pixels": 49612,
-    "red_pixels": 6883,
+    "white_pixels": 232149,
+    "black_pixels": 49928,
+    "red_pixels": 5923,
     "other_pixels": 0
   },
   "movement_components": [
     {
-      "area_pixels": 1282,
+      "area_pixels": 2999,
+      "direction": "JV",
+      "motion_source": "precipitation",
+      "movement_vector_px_per_5min": {
+        "vx": 4.0,
+        "vy": 4.0
+      },
+      "center_px": {
+        "x": 536.0,
+        "y": 95.5
+      },
+      "consistent_measurements": 2
+    },
+    {
+      "area_pixels": 1457,
       "direction": "JV",
       "motion_source": "precipitation",
       "movement_vector_px_per_5min": {
@@ -68,45 +82,49 @@
         "vy": 3.0
       },
       "center_px": {
-        "x": 351.9,
-        "y": 98.1
-      },
-      "consistent_measurements": 2
-    },
-    {
-      "area_pixels": 976,
-      "direction": "JV",
-      "motion_source": "precipitation",
-      "movement_vector_px_per_5min": {
-        "vx": 4.0,
-        "vy": 4.0
-      },
-      "center_px": {
-        "x": 267.1,
-        "y": 171.2
-      },
-      "consistent_measurements": 3,
-      "temporal_previous_direction": "JV",
-      "temporal_turn_deg": 11.3,
-      "temporal_match_distance_px": 7.0,
-      "temporal_guard_action": "accepted"
-    },
-    {
-      "area_pixels": 954,
-      "direction": "JV",
-      "motion_source": "precipitation",
-      "movement_vector_px_per_5min": {
-        "vx": 4.0,
-        "vy": 4.0
-      },
-      "center_px": {
-        "x": 306.8,
-        "y": 139.7
+        "x": 348.4,
+        "y": 95.7
       },
       "consistent_measurements": 2,
       "temporal_previous_direction": "JV",
       "temporal_turn_deg": 0.0,
-      "temporal_match_distance_px": 4.9,
+      "temporal_match_distance_px": 4.3,
+      "temporal_guard_action": "accepted"
+    },
+    {
+      "area_pixels": 898,
+      "direction": "JV",
+      "motion_source": "precipitation",
+      "movement_vector_px_per_5min": {
+        "vx": 4.0,
+        "vy": 6.0
+      },
+      "center_px": {
+        "x": 272.1,
+        "y": 176.3
+      },
+      "consistent_measurements": 3,
+      "temporal_previous_direction": "JV",
+      "temporal_turn_deg": 11.3,
+      "temporal_match_distance_px": 7.1,
+      "temporal_guard_action": "accepted"
+    },
+    {
+      "area_pixels": 684,
+      "direction": "JV",
+      "motion_source": "precipitation",
+      "movement_vector_px_per_5min": {
+        "vx": 4.0,
+        "vy": 4.0
+      },
+      "center_px": {
+        "x": 314.8,
+        "y": 139.6
+      },
+      "consistent_measurements": 3,
+      "temporal_previous_direction": "JV",
+      "temporal_turn_deg": 0.0,
+      "temporal_match_distance_px": 8.0,
       "temporal_guard_action": "accepted"
     }
   ]
