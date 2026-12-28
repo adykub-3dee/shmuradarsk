@@ -1,10 +1,10 @@
 {
-  "generated_utc": "2026-12-28T12:38:25.606565+00:00",
-  "latest_radar_utc": "2026-12-28T12:30:00+00:00",
-  "source_url": "https://www.shmu.sk/data/data002/radar-cappi_z_2_600x480-20261228-1230-mosaic--.png",
+  "generated_utc": "2026-12-28T12:43:17.602992+00:00",
+  "latest_radar_utc": "2026-12-28T12:35:00+00:00",
+  "source_url": "https://www.shmu.sk/data/data002/radar-cappi_z_2_600x480-20261228-1235-mosaic--.png",
   "mode": "fixed_basemap_overlay_v1",
   "base_map": "base_map.png",
-  "precipitation_pixels": 37347,
+  "precipitation_pixels": 37003,
   "strong_core_pixels": 0,
   "strong_core_enabled": true,
   "strong_core_rgb_threshold": {
@@ -18,7 +18,7 @@
   "motion_scope": "per_connected_component",
   "motion_min_component_pixels": 250,
   "motion_min_precip_pixels": 250,
-  "motion_candidate_components": 8,
+  "motion_candidate_components": 7,
   "motion_arrows": 1,
   "motion_core_guided_arrows": 0,
   "motion_precipitation_only_arrows": 1,
@@ -41,9 +41,9 @@
     "max_width": 16,
     "max_height": 16,
     "detected": 95,
-    "filled": 80,
-    "filled_pixels": 350,
-    "largest_filled_pixels": 32
+    "filled": 76,
+    "filled_pixels": 233,
+    "largest_filled_pixels": 34
   },
   "core_motion_history_frames": 5,
   "core_motion_min_positions": 3,
@@ -53,14 +53,14 @@
     "#FF0000"
   ],
   "palette_stats": {
-    "white_pixels": 211765,
-    "black_pixels": 45966,
-    "red_pixels": 30269,
+    "white_pixels": 211978,
+    "black_pixels": 46052,
+    "red_pixels": 29970,
     "other_pixels": 0
   },
   "movement_components": [
     {
-      "area_pixels": 739,
+      "area_pixels": 727,
       "direction": "JV",
       "motion_source": "precipitation",
       "movement_vector_px_per_5min": {
@@ -68,13 +68,13 @@
         "vy": 4.0
       },
       "center_px": {
-        "x": 309.8,
-        "y": 97.7
+        "x": 315.4,
+        "y": 102.8
       },
-      "consistent_measurements": 3,
+      "consistent_measurements": 4,
       "temporal_previous_direction": "JV",
-      "temporal_turn_deg": 7.1,
-      "temporal_match_distance_px": 10.5,
+      "temporal_turn_deg": 0.0,
+      "temporal_match_distance_px": 7.6,
       "temporal_guard_action": "accepted"
     }
   ]
