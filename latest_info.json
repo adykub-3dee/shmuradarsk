@@ -1,10 +1,10 @@
 {
-  "generated_utc": "2026-12-29T20:48:15.847226+00:00",
-  "latest_radar_utc": "2026-12-29T20:40:00+00:00",
-  "source_url": "https://www.shmu.sk/data/data002/radar-cappi_z_2_600x480-20261229-2040-mosaic--.png",
+  "generated_utc": "2026-12-29T20:53:34.376696+00:00",
+  "latest_radar_utc": "2026-12-29T20:45:00+00:00",
+  "source_url": "https://www.shmu.sk/data/data002/radar-cappi_z_2_600x480-20261229-2045-mosaic--.png",
   "mode": "fixed_basemap_overlay_v1",
   "base_map": "base_map.png",
-  "precipitation_pixels": 4670,
+  "precipitation_pixels": 4521,
   "strong_core_pixels": 0,
   "strong_core_enabled": true,
   "strong_core_rgb_threshold": {
@@ -40,10 +40,10 @@
     "max_pixels": 144,
     "max_width": 16,
     "max_height": 16,
-    "detected": 3,
-    "filled": 3,
-    "filled_pixels": 8,
-    "largest_filled_pixels": 4
+    "detected": 5,
+    "filled": 5,
+    "filled_pixels": 7,
+    "largest_filled_pixels": 3
   },
   "core_motion_history_frames": 5,
   "core_motion_min_positions": 3,
@@ -53,14 +53,14 @@
     "#FF0000"
   ],
   "palette_stats": {
-    "white_pixels": 234997,
-    "black_pixels": 50154,
-    "red_pixels": 2849,
+    "white_pixels": 235090,
+    "black_pixels": 50120,
+    "red_pixels": 2790,
     "other_pixels": 0
   },
   "movement_components": [
     {
-      "area_pixels": 3316,
+      "area_pixels": 3419,
       "direction": "V",
       "motion_source": "precipitation",
       "movement_vector_px_per_5min": {
@@ -68,35 +68,35 @@
         "vy": 1.0
       },
       "center_px": {
-        "x": 183.5,
-        "y": 131.4
+        "x": 187.8,
+        "y": 129.7
       },
       "consistent_measurements": 4,
-      "temporal_previous_direction": "V",
-      "temporal_turn_deg": 0.0,
-      "temporal_match_distance_px": 3.9,
-      "temporal_guard_action": "accepted"
-    },
-    {
-      "area_pixels": 359,
-      "direction": "V",
-      "motion_source": "precipitation",
-      "movement_vector_px_per_5min": {
-        "vx": 6.0,
-        "vy": 2.0
-      },
-      "center_px": {
-        "x": 85.2,
-        "y": 201.3
-      },
-      "consistent_measurements": 5,
       "temporal_previous_direction": "V",
       "temporal_turn_deg": 0.0,
       "temporal_match_distance_px": 4.6,
       "temporal_guard_action": "accepted"
     },
     {
-      "area_pixels": 343,
+      "area_pixels": 341,
+      "direction": "JV",
+      "motion_source": "precipitation",
+      "movement_vector_px_per_5min": {
+        "vx": 4.0,
+        "vy": 2.0
+      },
+      "center_px": {
+        "x": 89.6,
+        "y": 203.1
+      },
+      "consistent_measurements": 5,
+      "temporal_previous_direction": "V",
+      "temporal_turn_deg": 8.1,
+      "temporal_match_distance_px": 4.8,
+      "temporal_guard_action": "accepted"
+    },
+    {
+      "area_pixels": 302,
       "direction": "V",
       "motion_source": "precipitation",
       "movement_vector_px_per_5min": {
@@ -104,13 +104,13 @@
         "vy": 2.0
       },
       "center_px": {
-        "x": 132.3,
-        "y": 211.0
+        "x": 134.8,
+        "y": 213.0
       },
       "consistent_measurements": 5,
       "temporal_previous_direction": "V",
-      "temporal_turn_deg": 3.4,
-      "temporal_match_distance_px": 5.1,
+      "temporal_turn_deg": 0.0,
+      "temporal_match_distance_px": 3.2,
       "temporal_guard_action": "accepted"
     }
   ]
