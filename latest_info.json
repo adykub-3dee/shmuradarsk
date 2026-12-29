@@ -1,10 +1,10 @@
 {
-  "generated_utc": "2026-12-29T11:48:22.497122+00:00",
-  "latest_radar_utc": "2026-12-29T11:40:00+00:00",
-  "source_url": "https://www.shmu.sk/data/data002/radar-cappi_z_2_600x480-20261229-1140-mosaic--.png",
+  "generated_utc": "2026-12-29T11:53:14.835013+00:00",
+  "latest_radar_utc": "2026-12-29T11:45:00+00:00",
+  "source_url": "https://www.shmu.sk/data/data002/radar-cappi_z_2_600x480-20261229-1145-mosaic--.png",
   "mode": "fixed_basemap_overlay_v1",
   "base_map": "base_map.png",
-  "precipitation_pixels": 4151,
+  "precipitation_pixels": 3916,
   "strong_core_pixels": 0,
   "strong_core_enabled": true,
   "strong_core_rgb_threshold": {
@@ -42,8 +42,8 @@
     "max_height": 16,
     "detected": 10,
     "filled": 7,
-    "filled_pixels": 77,
-    "largest_filled_pixels": 69
+    "filled_pixels": 46,
+    "largest_filled_pixels": 34
   },
   "core_motion_history_frames": 5,
   "core_motion_min_positions": 3,
@@ -53,14 +53,14 @@
     "#FF0000"
   ],
   "palette_stats": {
-    "white_pixels": 235544,
-    "black_pixels": 49827,
-    "red_pixels": 2629,
+    "white_pixels": 235521,
+    "black_pixels": 49815,
+    "red_pixels": 2664,
     "other_pixels": 0
   },
   "movement_components": [
     {
-      "area_pixels": 3071,
+      "area_pixels": 3125,
       "direction": "JV",
       "motion_source": "precipitation",
       "movement_vector_px_per_5min": {
@@ -68,13 +68,17 @@
         "vy": 4.0
       },
       "center_px": {
-        "x": 515.4,
-        "y": 97.5
+        "x": 521.1,
+        "y": 100.6
       },
-      "consistent_measurements": 3
+      "consistent_measurements": 4,
+      "temporal_previous_direction": "JV",
+      "temporal_turn_deg": 0.0,
+      "temporal_match_distance_px": 6.4,
+      "temporal_guard_action": "accepted"
     },
     {
-      "area_pixels": 316,
+      "area_pixels": 323,
       "direction": "JV",
       "motion_source": "precipitation",
       "movement_vector_px_per_5min": {
@@ -82,10 +86,14 @@
         "vy": 2.0
       },
       "center_px": {
-        "x": 551.0,
-        "y": 190.1
+        "x": 552.3,
+        "y": 195.6
       },
-      "consistent_measurements": 4
+      "consistent_measurements": 3,
+      "temporal_previous_direction": "JV",
+      "temporal_turn_deg": 0.0,
+      "temporal_match_distance_px": 5.7,
+      "temporal_guard_action": "accepted"
     }
   ]
 }
